@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View Students</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Registered Students</h1>
+<div>
+    <input
+        type="text"
+        id="searchRegno"
+        placeholder="Enter Register Number"
+    >
+<button onclick="searchStudent()">Search</button>
+<button onclick="loadStudents()">Show All</button>
+<button onclick="deleteStudent()">Delete Student</button>
+<button onclick="editStudent()">Edit Student</button>
+</div>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Register Number</th>
+                <th>Department</th>
+                <th>Year</th>
+                <th>Mark 1</th>
+                <th>Mark 2</th>
+                <th>Mark 3</th>
+                <th>Mark 4</th>
+                <th>Mark 5</th>
+            </tr>
+        </thead>
+
+        <tbody id="studentsTable">
+        </tbody>
+    </table>
+
+    <script src="students.js"></script>
+
+</body>
+</html>

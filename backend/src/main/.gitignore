@@ -1,0 +1,15 @@
+# Java build files
+backend/target/
+
+# VS Code settings
+.vscode/
+
+# IntelliJ settings
+.idea/
+
+# Compiled Java files
+*.class
+
+# Environment files
+.env
+.env.*
